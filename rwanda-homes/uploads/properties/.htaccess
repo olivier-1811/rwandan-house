@@ -1,0 +1,10 @@
+# This directory stores all property images
+# Make sure this directory is writable by the web server
+
+# Permissions for Linux/Mac:
+# chmod 777 properties/
+
+# Permissions for Windows:
+# Right-click > Properties > Security > Edit > Full Control
+
+# DO NOT DELETE THIS FILE - It ensures the directory structure is maintained
